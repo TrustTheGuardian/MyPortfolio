@@ -25,6 +25,12 @@ const CERTS_EARNED = [
   },
   {
     category: 'OFFENSIVE SECURITY',
+    issuer: 'Cisco',
+    name: 'Ethical Hacker',
+    image: '/images/Certifications/Cisco/Ethical_Hacker.png',
+  },
+  {
+    category: 'OFFENSIVE SECURITY',
     issuer: 'Various',
     name: 'Fundamentals of Ethical Hacking',
     image: '/images/Certifications/FundamentalOfEthicalHacking/Fundamentals_Ethical_Hacking.png',
@@ -55,12 +61,6 @@ const CERTS_EARNED = [
     issuer: 'Cisco',
     name: 'CCNAv7: Switching, Routing & Wireless Essentials',
     image: '/images/Certifications/Cisco/CCNAv7_Switching_Routing.png',
-  },
-  {
-    category: 'NETWORKING & SYSTEMS',
-    issuer: 'Cisco',
-    name: 'Ethical Hacker',
-    image: '/images/Certifications/Cisco/Ethical_Hacker.png',
   },
   {
     category: 'NETWORKING & SYSTEMS',
