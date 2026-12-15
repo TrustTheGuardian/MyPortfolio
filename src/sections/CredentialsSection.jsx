@@ -8,8 +8,8 @@ const CERTS_EARNED = [
   {
     category: 'OFFENSIVE SECURITY',
     issuer: 'CyberWarfare Live',
-    name: 'CAPen — Certified AppSec Pentester (with Merit)',
-    image: '/images/Certifications/CyberWarfareLive/API_RTA_Gomez.jpg',
+    name: 'CRTA — Certified Red Team Analyst - Latest',
+    image: '/images/Certifications/CyberWarfareLive/CRTA.png',
   },
   {
     category: 'OFFENSIVE SECURITY',
