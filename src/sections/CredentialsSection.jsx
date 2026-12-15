@@ -7,6 +7,12 @@ const CERTS_EARNED = [
   // ── OFFENSIVE SECURITY ──────────────────────────────────────────────────────
   {
     category: 'OFFENSIVE SECURITY',
+    issuer: 'CyberWarfare Live',
+    name: 'CAPen — Certified AppSec Pentester (with Merit)',
+    image: '/images/Certifications/CyberWarfareLive/API_RTA_Gomez.jpg',
+  },
+  {
+    category: 'OFFENSIVE SECURITY',
     issuer: 'APIsec University',
     name: 'API Penetration Testing — Certificate of Completion',
     image: '/images/Certifications/ApiSecUni/API_PenTest_CertOfCompletion_Gomez.jpg',
@@ -14,7 +20,7 @@ const CERTS_EARNED = [
   {
     category: 'OFFENSIVE SECURITY',
     issuer: 'CyberWarfare Live',
-    name: 'API Red Team Assessment — Gomez',
+    name: 'API Red Team Analyst',
     image: '/images/Certifications/CyberWarfareLive/API_RTA_Gomez.jpg',
   },
   {
@@ -29,6 +35,7 @@ const CERTS_EARNED = [
     name: 'CAPen — Certified AppSec Pentester (with Merit)',
     image: '/images/Certifications/SecOpsGroup/CAPen_withMerit_Gomez.jpg',
   },
+
 
   // ── NETWORKING & SYSTEMS ────────────────────────────────────────────────────
   {
